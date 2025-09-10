@@ -2,7 +2,7 @@
 
 ### My name is Anatolii Komisarenko
 
-## I'm a Middle Data Analyst in DNS Retail
+## I'm a Data Analyst in DNS Retail
 
 * I used to work as a scientist studying the ecology of marine systems.
 * My employment in data analysis began in 2024.

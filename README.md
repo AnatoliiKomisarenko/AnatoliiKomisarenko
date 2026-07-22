@@ -11,7 +11,7 @@
 
 ### My skills:
 
-* PostgreSQL, Clickhouse.
+* Clickhouse, PostgreSQL.
 * Python, R.
 * Apache Superset, Tableau.
 
